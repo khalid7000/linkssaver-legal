@@ -261,6 +261,9 @@
   }
   .status.used { color: var(--accent); }
   .status.unused { color: var(--text-muted); }
+  section code { font-family: ui-monospace, monospace; font-size: 0.88em; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+  .other { font-size: 0.88rem; color: var(--text-muted); margin: -20px 0 32px; }
+  .other a { color: var(--accent); }
 
   .callout {
     border-left: 3px solid var(--heading);
@@ -316,7 +319,7 @@
     <div class="masthead-text">
       <h1>LinksSaver Privacy Policy</h1>
       <div class="meta-line">
-        <span><b>Effective</b> September 23, 2026</span>
+        <span><b>Effective</b> November 27, 2026</span>
         <span>&middot;</span>
         <span>Applies to <b>com.linkssaver.thelinksbox</b> on Google Play</span>
       </div>
@@ -325,11 +328,14 @@
 
   <p class="lede">LinksSaver is a bookmark and note-keeping app built to work the way a filing cabinet does &mdash; everything you save stays in the drawer you put it in, on your own device, unless you personally decide to move a copy somewhere else.</p>
 
+  <p class="other">Using LinksSaver on iPhone or iPad? See the <a href="ios.html">iOS privacy policy</a>.</p>
+
   <div class="glance">
     <div class="glance-label">At a glance</div>
     <ul>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Your links, notes, folders, and attached files are stored only on your device.</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Nothing leaves your device unless you choose to back up to your own Google Drive.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Nothing leaves your device unless you choose to export or share it yourself.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> AI notes are written on your device &mdash; no page content or note text is sent to any server.</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> No advertising, no analytics, no trackers, and no advertising ID are used.</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> LinksSaver has no server of its own &mdash; there is nowhere for your data to be collected to.</li>
     </ul>
@@ -339,8 +345,9 @@
     <div class="toc-label">In this policy</div>
     <ol>
       <li><a href="#storage">What LinksSaver stores, and where</a></li>
-      <li><a href="#drive">Optional backup to Google Drive</a></li>
-      <li><a href="#camera">Camera and attached photos</a></li>
+      <li><a href="#export">Backups, exports and sharing</a></li>
+      <li><a href="#camera">Camera, video and sound</a></li>
+      <li><a href="#ai">AI notes</a></li>
       <li><a href="#network">Network access</a></li>
       <li><a href="#permissions">Permissions this app requests</a></li>
       <li><a href="#sharing">Sharing with third parties</a></li>
@@ -356,25 +363,29 @@
     <p>This data is removed automatically if you uninstall the app, or manually whenever you delete a link, note, or folder from within LinksSaver.</p>
   </section>
 
-  <section id="drive">
-    <h2><span class="num">02</span>Optional backup to Google Drive</h2>
-    <p>LinksSaver can export a backup of your saved links to a folder you choose &mdash; either on your device's own storage, or, if you sign in with your Google account, to your own Google Drive.</p>
-    <p>When you use this feature, LinksSaver asks Google directly for permission to read and write files in your Drive. The backup file goes straight from your device to your Drive; LinksSaver never sees or stores a copy of it anywhere else. You can revoke this access at any time from your Google Account's <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">connected apps &amp; sites</a> settings, and Google's handling of your Drive data is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's own privacy policy</a>.</p>
-    <div class="callout">Restoring from a backup works the same way in reverse: LinksSaver reads the file directly from wherever you saved it, and nothing passes through a LinksSaver-operated server &mdash; because none exists.</div>
+  <section id="export">
+    <h2><span class="num">02</span>Backups, exports and sharing</h2>
+    <p>You can save a backup file (<code>.xml</code> or <code>.lzip</code>) to your device's storage, or share links, notes and files with another app. When you share, Android shows its standard share sheet and the content goes only where you send it &mdash; for example email, a messaging app, or a cloud storage app you choose. Restoring reads a backup file you pick in the same way.</p>
+    <div class="callout">Nothing passes through a LinksSaver-operated server at any point &mdash; because none exists.</div>
   </section>
 
   <section id="camera">
-    <h2><span class="num">03</span>Camera and attached photos</h2>
-    <p>LinksSaver requests camera access only so you can attach a photo you take to a link or note, if you choose to. The camera is never activated automatically, and any photo you capture is stored the same way as the rest of your data &mdash; locally, in your private LinksSaver database.</p>
+    <h2><span class="num">03</span>Camera, video and sound</h2>
+    <p>LinksSaver asks for camera access only so you can take a photo to save into a folder, when you choose to. Videos and sound recordings are made with your device's own camera or recorder app, again only when you ask. Nothing is ever captured automatically, and whatever you capture is stored like the rest of your data &mdash; privately, on your device.</p>
+  </section>
+
+  <section id="ai">
+    <h2><span class="num">04</span>AI notes</h2>
+    <p>The optional AI note feature writes a short summary of a saved page entirely on your device. To use it, you choose to download a language model file (about 258&nbsp;MB, model data only); the file is downloaded from Hugging Face like any ordinary download, and from then on notes are generated offline. No page content, prompt or note text is ever sent off your device.</p>
   </section>
 
   <section id="network">
-    <h2><span class="num">04</span>Network access</h2>
-    <p>LinksSaver connects to the internet for the things you'd expect from a bookmarking app: loading the web page behind a saved link when you open it, fetching a thumbnail preview for a saved page, downloading a page for offline reading when you ask it to, and talking to Google's own servers during an optional Drive backup or restore. None of this traffic is routed through, or logged by, any server that LinksSaver operates.</p>
+    <h2><span class="num">05</span>Network access</h2>
+    <p>LinksSaver connects to the internet only for what you'd expect from a bookmarking app: opening the web pages behind your saved links, fetching a page's title, icon and preview from that website, saving a page for offline reading when you ask it to, and the optional AI model download described above. These requests go directly from your device to the websites concerned; none of this traffic is routed through, or logged by, any server operated by LinksSaver.</p>
   </section>
 
   <section id="permissions">
-    <h2><span class="num">05</span>Permissions this app requests</h2>
+    <h2><span class="num">06</span>Permissions this app requests</h2>
     <p>Android requires every permission an app might use to be declared up front. Here is what each one declared by LinksSaver is actually for:</p>
     <div class="table-wrap">
       <table class="permissions">
@@ -382,34 +393,33 @@
           <tr><th>Permission</th><th>Used for</th><th>Status</th></tr>
         </thead>
         <tbody>
-          <tr><td><code>INTERNET</code></td><td>Opening saved links, loading previews, and optional Drive backup/restore.</td><td class="status used">In use</td></tr>
+          <tr><td><code>INTERNET</code></td><td>Opening saved links, loading previews and offline copies, and the optional AI model download.</td><td class="status used">In use</td></tr>
           <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Checking whether a connection is available before attempting a network action.</td><td class="status used">In use</td></tr>
-          <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Resuming LinksSaver's on-device reminder checks after your phone restarts.</td><td class="status used">In use</td></tr>
-          <tr><td><code>CAMERA</code></td><td>Taking a photo to attach to a link or note, only when you choose to.</td><td class="status used">In use</td></tr>
+          <tr><td><code>CAMERA</code></td><td>Taking a photo to save into a folder, only when you choose to.</td><td class="status used">In use</td></tr>
           <tr><td><code>ACCESS_FINE_LOCATION</code></td><td>Not used by this app &mdash; explicitly removed in the app manifest.</td><td class="status unused">Not used</td></tr>
-          <tr><td><code>RECORD_AUDIO</code></td><td>Not used by this app &mdash; explicitly removed in the app manifest.</td><td class="status unused">Not used</td></tr>
+          <tr><td><code>RECORD_AUDIO</code></td><td>Not requested &mdash; sound is recorded by your device's own recorder app; explicitly removed in the app manifest.</td><td class="status unused">Not used</td></tr>
         </tbody>
       </table>
     </div>
   </section>
 
   <section id="sharing">
-    <h2><span class="num">06</span>Sharing with third parties</h2>
-    <p>LinksSaver does not sell, rent, or share your data with advertisers, analytics vendors, or any other third party. The only outside service involved at all is Google's own Sign-In and Drive, and only when you deliberately turn on backup or restore. LinksSaver includes no advertising SDK and no analytics SDK, and does not read or transmit your device's advertising ID.</p>
+    <h2><span class="num">07</span>Sharing with third parties</h2>
+    <p>LinksSaver does not sell, rent, or share your data with advertisers, analytics vendors, or any other third party. It includes no advertising SDK and no analytics SDK, and does not read or transmit your device's advertising ID.</p>
   </section>
 
   <section id="retention">
-    <h2><span class="num">07</span>Retention and deletion</h2>
-    <p>Your data stays on your device for as long as you keep the app installed, or until you delete it yourself within LinksSaver. Anything you've backed up to your own Google Drive stays there under your control, and can be deleted the same way you'd delete any other file in your Drive.</p>
+    <h2><span class="num">08</span>Retention and deletion</h2>
+    <p>Your data stays on your device for as long as you keep the app installed, or until you delete it yourself within LinksSaver. Uninstalling the app removes its data. Backup files you saved or shared stay wherever you put them, under your control.</p>
   </section>
 
   <section id="children">
-    <h2><span class="num">08</span>Children's privacy</h2>
+    <h2><span class="num">09</span>Children's privacy</h2>
     <p>LinksSaver is a general-audience productivity tool and is not directed at children under 13. It does not knowingly collect personal information from children.</p>
   </section>
 
   <section id="changes">
-    <h2><span class="num">09</span>Changes to this policy</h2>
+    <h2><span class="num">10</span>Changes to this policy</h2>
     <p>If this policy changes, the update will be published on this same page with a new effective date above. Continued use of LinksSaver after a change means you accept the revised policy.</p>
   </section>
 
