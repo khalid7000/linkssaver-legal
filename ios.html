@@ -325,7 +325,7 @@
     <div class="masthead-text">
       <h1>LinksSaver Privacy Policy &mdash; iPhone &amp; iPad</h1>
       <div class="meta-line">
-        <span><b>Effective</b> November 27, 2026</span>
+        <span><b>Effective</b> December 15, 2026</span>
         <span>&middot;</span>
         <span>Applies to <b>LinksSaver</b> for iPhone and iPad on the App Store</span>
       </div>
@@ -339,7 +339,7 @@
     <div class="glance-label">At a glance</div>
     <ul>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Your links, notes, folders and attached files are stored only on your iPhone or iPad.</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Nothing leaves your device unless you choose to export or share it yourself.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Nothing leaves your device unless you choose to export or share it yourself, or turn on backup to your own Google Drive &mdash; backups go straight to your own account, and we never see them.</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> AI notes are written on your device &mdash; no page content or note text is sent to any server.</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> No advertising, no analytics, no trackers, no tracking across apps, and no account to create.</li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> LinksSaver has no server of its own &mdash; there is nowhere for your data to be collected to.</li>
@@ -351,6 +351,7 @@
     <ol>
       <li><a href="#storage">What LinksSaver stores, and where</a></li>
       <li><a href="#export">Backups, exports and sharing</a></li>
+      <li><a href="#drive">Backup to your Google Drive</a></li>
       <li><a href="#camera">Camera, microphone and photos</a></li>
       <li><a href="#ai">AI notes</a></li>
       <li><a href="#network">Network access</a></li>
@@ -358,6 +359,7 @@
       <li><a href="#sharing">Sharing with third parties</a></li>
       <li><a href="#retention">Retention and deletion</a></li>
       <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#format">The LinksSaver file format</a></li>
       <li><a href="#changes">Changes to this policy</a></li>
     </ol>
   </nav>
@@ -365,32 +367,41 @@
   <section id="storage">
     <h2><span class="num">01</span>What LinksSaver stores, and where</h2>
     <p>Every link, note, folder and attachment you create is stored in LinksSaver's private storage on your device. iOS keeps this storage separate from other apps. LinksSaver's own Share extension and Home Screen widgets read the same storage (through an App Group belonging only to LinksSaver) so they can save into, and show, your folders.</p>
-    <p>LinksSaver does not sync your data to iCloud or any other online service. If you turn on Apple's own iCloud Backup or back up your device to a computer, iOS may include LinksSaver's data in that device backup; that is controlled by you in iOS Settings and governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's privacy policy</a>.</p>
+    <p>LinksSaver does not sync your data to any online service. It copies data off your device only when you export or share it, or when you turn on Automatic Backup to a folder you choose (which may be in iCloud Drive) or to your own Google Drive. If you turn on Apple's own iCloud Backup or back up your device to a computer, iOS may include LinksSaver's data in that device backup; that is controlled by you in iOS Settings and governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's privacy policy</a>.</p>
   </section>
 
   <section id="export">
     <h2><span class="num">02</span>Backups, exports and sharing</h2>
-    <p>You can export a backup file (<code>.xml</code> or <code>.lzip</code>) or share links, notes and files. When you do, iOS shows its standard share sheet or file picker and the file goes only where you send it &mdash; for example the Files app, iCloud Drive, AirDrop, Mail or another app you choose. Restoring reads a backup file you pick in the same way. Nothing passes through a LinksSaver-operated server, because none exists.</p>
+    <p>You can export a backup file (<code>.xml</code> or <code>.lzip</code>) or share links, notes and files. When you do, iOS shows its standard share sheet or file picker and the file goes only where you send it &mdash; for example the Files app, iCloud Drive, AirDrop, Mail or another app you choose. Restoring reads a backup file you pick in the same way. You can also turn on <b>Automatic Backup</b>, which saves a backup on a schedule to a folder you choose in the Files app, or to your own Google Drive (see the next section). Nothing passes through a LinksSaver-operated server, because none exists.</p>
+  </section>
+
+  <section id="drive">
+    <h2><span class="num">03</span>Backup to your Google Drive</h2>
+    <p>If you choose <b>Google Drive</b> in Automatic Backup, or <b>Restore from Google Drive</b>, LinksSaver asks you to sign in to Google and allow access to your Drive. It asks only for Google&rsquo;s most limited Drive permission (<code>drive.file</code>), which lets LinksSaver see and change only the files LinksSaver itself created. It cannot see, read or change anything else in your Drive.</p>
+    <p><b>What LinksSaver does with this access:</b> it creates a folder called &ldquo;LinksSaver Backups&rdquo; in your Drive and uploads your backup files to it; it deletes its own older automatic backups beyond the number you chose to keep; and it lists and downloads those backups when you restore. It also reads your Google account&rsquo;s email address, to show you which account is in use, and your Drive&rsquo;s free space, to warn you if a backup won&rsquo;t fit.</p>
+    <p><b>Where your data goes:</b> backups travel directly from your device to Google&rsquo;s servers over an encrypted connection. They never pass through a server run by LinksSaver, and we never receive, see or store them. They are kept in your Google account under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s privacy policy</a>, and you can view or delete them in Google Drive at any time.</p>
+    <p><b>Your Google sign-in:</b> the permission Google gives LinksSaver is kept only on your device, so scheduled backups can run without asking again. On iPhone and iPad it is kept in the device&rsquo;s Keychain; choosing <b>Use Another Account</b> removes it. You can also remove LinksSaver&rsquo;s access at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</p>
+    <div class="callout">LinksSaver&rsquo;s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from Google is used only to make and restore your backups. It is never used for advertising, never sold, never shared with anyone, and never read by a person.</div>
   </section>
 
   <section id="camera">
-    <h2><span class="num">03</span>Camera, microphone and photos</h2>
+    <h2><span class="num">04</span>Camera, microphone and photos</h2>
     <p>LinksSaver asks for camera access only when you choose <b>Add &rarr; Camera</b> to take a photo or video, and microphone access only when you choose <b>Add &rarr; Record Sound</b> or record a video. Neither is ever switched on automatically.</p>
-    <p>When you add photos from your library, LinksSaver uses Apple's photo picker, which gives the app only the photos you select &mdash; it never has access to the rest of your library. Anything you capture or add is stored like the rest of your data, privately on your device.</p>
+    <p>When you add photos from your library, LinksSaver uses Apple's photo picker, which gives the app only the photos you select &mdash; it never has access to the rest of your library. The one exception is <b>Find Them</b>, for links whose photos or videos are missing (for example after restoring a backup from another phone): only when you tap it, LinksSaver asks for access to your photo library so it can look for those files. Nothing is copied off your device. Anything you capture or add is stored like the rest of your data, privately on your device.</p>
   </section>
 
   <section id="ai">
-    <h2><span class="num">04</span>AI notes</h2>
+    <h2><span class="num">05</span>AI notes</h2>
     <p>The optional AI note feature writes a short summary of a saved page entirely on your device. Where Apple Intelligence is available, it uses Apple's on-device model. Otherwise you can choose to download a language model file (about 258&nbsp;MB, model data only) from Settings &rarr; On-device AI model; the file is downloaded from Hugging Face like any ordinary download, and from then on notes are generated offline. No page content, prompt or note text is ever sent off your device.</p>
   </section>
 
   <section id="network">
-    <h2><span class="num">05</span>Network access</h2>
-    <p>LinksSaver connects to the internet only for what you'd expect from a bookmarking app: opening the web pages behind your saved links, fetching a page's title, icon and preview from that website, saving a page for offline reading when you ask it to, and the optional AI model download described above. These requests go directly from your device to the websites concerned; none of this traffic is routed through, or logged by, any server operated by LinksSaver.</p>
+    <h2><span class="num">06</span>Network access</h2>
+    <p>LinksSaver connects to the internet only for what you'd expect from a bookmarking app: opening the web pages behind your saved links, fetching a page's title, icon and preview from that website, saving a page for offline reading when you ask it to, the optional AI model download described above, and &mdash; only if you turn it on &mdash; Google sign-in and Google Drive for your backups. These requests go directly from your device to the websites concerned; none of this traffic is routed through, or logged by, any server operated by LinksSaver.</p>
   </section>
 
   <section id="permissions">
-    <h2><span class="num">06</span>Permissions this app asks for</h2>
+    <h2><span class="num">07</span>Permissions this app asks for</h2>
     <p>iOS asks for your permission before an app can use certain features. Here is what LinksSaver uses and why:</p>
     <div class="table-wrap">
       <table class="permissions">
@@ -398,7 +409,7 @@
         <tbody>
           <tr><td><code>Camera</code></td><td>Taking a photo or video to save into a folder, only when you choose Add &rarr; Camera.</td><td class="status used">When you choose</td></tr>
           <tr><td><code>Microphone</code></td><td>Recording sound, or the sound of a video, only when you choose to.</td><td class="status used">When you choose</td></tr>
-          <tr><td><code>Photos</code></td><td>Not requested &mdash; Apple's photo picker shares only the photos you pick.</td><td class="status unused">Not needed</td></tr>
+          <tr><td><code>Photos</code></td><td>Only when you tap <b>Find Them</b> for missing files: LinksSaver looks in your library for the photos and videos your links point to. Adding photos uses Apple's picker, which shares only the photos you pick.</td><td class="status used">When you choose</td></tr>
           <tr><td><code>Location</code></td><td>Not used by this app.</td><td class="status unused">Not used</td></tr>
           <tr><td><code>Contacts</code></td><td>Not used by this app.</td><td class="status unused">Not used</td></tr>
           <tr><td><code>Tracking</code></td><td>Not used &mdash; LinksSaver never tracks you across apps or websites.</td><td class="status unused">Not used</td></tr>
@@ -408,22 +419,29 @@
   </section>
 
   <section id="sharing">
-    <h2><span class="num">07</span>Sharing with third parties</h2>
-    <p>LinksSaver does not sell, rent or share your data with advertisers, data brokers, analytics vendors or anyone else. It contains no advertising SDK and no analytics SDK, does not use the advertising identifier, and does not track you across apps or websites. In App Store terms: <b>Data Not Collected</b>.</p>
+    <h2><span class="num">08</span>Sharing with third parties</h2>
+    <p>LinksSaver does not sell, rent or share your data with advertisers, data brokers, analytics vendors or anyone else. It contains no advertising SDK and no analytics SDK, does not use the advertising identifier, and does not track you across apps or websites. The only data that ever goes to another company is your own backup, sent at your request to your own Google Drive, as described above. In App Store terms: <b>Data Not Collected</b>.</p>
   </section>
 
   <section id="retention">
-    <h2><span class="num">08</span>Retention and deletion</h2>
-    <p>Your data stays on your device for as long as you keep the app, or until you delete it yourself within LinksSaver. Deleting the app removes LinksSaver's data from the device. Backup files you exported stay wherever you saved them, under your control.</p>
+    <h2><span class="num">09</span>Retention and deletion</h2>
+    <p>Your data stays on your device for as long as you keep the app, or until you delete it yourself within LinksSaver. Deleting the app removes LinksSaver's data from the device. Backups in your Google Drive stay there until you delete them, or until LinksSaver replaces them with newer automatic backups as you set under <b>Keep</b>; uninstalling LinksSaver does not remove them. Backup files you exported stay wherever you saved them, under your control.</p>
   </section>
 
   <section id="children">
-    <h2><span class="num">09</span>Children's privacy</h2>
+    <h2><span class="num">10</span>Children's privacy</h2>
     <p>LinksSaver is a general-audience productivity app and is not directed at children under 13. It does not collect personal information from anyone, including children.</p>
   </section>
 
+  <section id="format">
+    <h2><span class="num">11</span>The LinksSaver file format</h2>
+    <p>Your backups are your data: you may always open, convert or move your own LinksSaver files with any tool you like.</p>
+    <p>The LinksSaver backup formats (<code>.lzip</code> and LinksSaver <code>.xml</code>), their structure and any documentation of them belong to the developer of LinksSaver. They are <b>free to use for non-commercial purposes</b> &mdash; for example a personal script, a school or research project, or a free, open-source tool.</p>
+    <p><b>Commercial use needs a licence.</b> Building support for reading or writing LinksSaver files into a commercial product or service &mdash; anything sold, paid for by subscription or advertising, or offered by a business to its customers &mdash; requires a separate, explicit written licence from the developer of LinksSaver. To ask for one, use the contact address below.</p>
+  </section>
+
   <section id="changes">
-    <h2><span class="num">10</span>Changes to this policy</h2>
+    <h2><span class="num">12</span>Changes to this policy</h2>
     <p>If this policy changes, the update will be published on this same page with a new effective date above.</p>
   </section>
 
